@@ -1,0 +1,129 @@
+{
+    "coins_to_track": {
+        "bitcoin": {
+            "coingecko_id": "bitcoin",
+            "yfinance_ticker": "BTC-USD",
+            "threshold": 0.02
+        },
+        "ethereum": {
+            "coingecko_id": "ethereum",
+            "yfinance_ticker": "ETH-USD",
+            "threshold": 0.02
+        },
+        "tether": {
+            "coingecko_id": "tether",
+            "yfinance_ticker": "USDT-USD",
+            "threshold": 0.01
+        },
+        "bnb": {
+            "coingecko_id": "binancecoin",
+            "yfinance_ticker": "BNB-USD",
+            "threshold": 0.03
+        },
+        "solana": {
+            "coingecko_id": "solana",
+            "yfinance_ticker": "SOL-USD",
+            "threshold": 0.035
+        },
+        "ripple": {
+            "coingecko_id": "ripple",
+            "yfinance_ticker": "XRP-USD",
+            "threshold": 0.025
+        },
+        "dogecoin": {
+            "coingecko_id": "dogecoin",
+            "yfinance_ticker": "DOGE-USD",
+            "threshold": 0.03
+        },
+        "cardano": {
+            "coingecko_id": "cardano",
+            "yfinance_ticker": "ADA-USD",
+            "threshold": 0.025
+        },
+        "avalanche": {
+            "coingecko_id": "avalanche-2",
+            "yfinance_ticker": "AVAX-USD",
+            "threshold": 0.03
+        },
+        "chainlink": {
+            "coingecko_id": "chainlink",
+            "yfinance_ticker": "LINK-USD",
+            "threshold": 0.025
+        },
+        "polkadot": {
+            "coingecko_id": "polkadot",
+            "yfinance_ticker": "DOT-USD",
+            "threshold": 0.03
+        },
+        "polygon": {
+            "coingecko_id": "matic-network",
+            "yfinance_ticker": "MATIC-USD",
+            "threshold": 0.03
+        },
+        "litecoin": {
+            "coingecko_id": "litecoin",
+            "yfinance_ticker": "LTC-USD",
+            "threshold": 0.025
+        },
+        "bitcoin-cash": {
+            "coingecko_id": "bitcoin-cash",
+            "yfinance_ticker": "BCH-USD",
+            "threshold": 0.025
+        },
+        "stellar": {
+            "coingecko_id": "stellar",
+            "yfinance_ticker": "XLM-USD",
+            "threshold": 0.025
+        },
+        "hedera": {
+            "coingecko_id": "hedera-hashgraph",
+            "yfinance_ticker": "HBAR-USD",
+            "threshold": 0.03
+        },
+        "uniswap": {
+            "coingecko_id": "uniswap",
+            "yfinance_ticker": "UNI-USD",
+            "threshold": 0.03
+        },
+        "cosmos": {
+            "coingecko_id": "cosmos",
+            "yfinance_ticker": "ATOM-USD",
+            "threshold": 0.03
+        },
+        "ethereum-classic": {
+            "coingecko_id": "ethereum-classic",
+            "yfinance_ticker": "ETC-USD",
+            "threshold": 0.03
+        },
+        "filecoin": {
+            "coingecko_id": "filecoin",
+            "yfinance_ticker": "FIL-USD",
+            "threshold": 0.035
+        },
+        "near-protocol": {
+            "coingecko_id": "near",
+            "yfinance_ticker": "NEAR-USD",
+            "threshold": 0.035
+        },
+        "monero": {
+            "coingecko_id": "monero",
+            "yfinance_ticker": "XMR-USD",
+            "threshold": 0.025
+        },
+        "algorand": {
+            "coingecko_id": "algorand",
+            "yfinance_ticker": "ALGO-USD",
+            "threshold": 0.03
+        },
+        "keta": {
+            "coingecko_id": "keta-capital",
+            "yfinance_ticker": "KETA-USD",
+            "threshold": 0.04
+        },
+        "researchcoin": {
+            "coingecko_id": "researchcoin",
+            "yfinance_ticker": "RSC-USD",
+            "threshold": 0.04
+        }
+    }
+}
